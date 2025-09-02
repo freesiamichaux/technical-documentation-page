@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical documentation HTML/CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header class="navbar-title">HTML/CSS Documentation</header>
+    <ul> 
+     <li><a href="#Introduction_to_HTML/CSS" class="nav-link" >Introduction to HTML/CSS</a></li>
+     <li><a href="#HTML_Basics" class="nav-link">HTML Basics</a></li>
+     <li><a href="#CSS_Basics" class="nav-link">CSS Basics</a></li>
+     <li><a href="#Layout" class="nav-link">Layout</a></li>
+     <li><a href="#Responsive_Design" class="nav-link">Responsive Design</a></li>
+     <li><a href="#Reference" class="nav-link">Reference</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction_to_HTML/CSS">
+      <header>Introduction to HTML/CSS</header>
+      <article>
+        <p>HTML (Hyper Text Markup Language) is a markup language used to structure the content of web pages using tags. HTML elements are made up of an opening tag, content and a closing tag.</p> 
+        <p>Eg: <code>&lt;h1&gt;Bienvenue sur mon site&lt;/h1&gt;</code><code>&lt;p&gt;Ceci est un paragraphe en HTML.&lt;/p&gt;</code></p>
+        
+        <p>CSS (Cascading Style Sheets) is a style language used to define the appearance and layout of html elements on a web page.</p> <p>Eg: <code>p {color: red;}</code></p>
+
+        <p>Why is HTML/CSS important to learn?</p>
+        <ul class="advantages-list">
+          <li>HTML and CSS are the foundations of web design.</li>
+          <li>When starting out in information technology, it is essential to understand the basics of how information is presented on a screen.</li>
+          <li>HTML and CSS are not only tools for creating websites, they are languages that help structure and shape information.</li>
+          <li>Even if you have no intention of becoming a web developer, knowing how to read and write some HTML and CSS will give you a better understanding of how the user interfaces we use every day work.</li>
+        </ul>
+      </article>
+    </section><hr>
+   
+    <section class="main-section" id="HTML_Basics">
+      <header>HTML Basics</header>
+      <article>
+        <p>HTML documents start with a doctype and are structured with the &lt;html&gt;, &lt;head&gt;, and &lt;body&gt; tags.</p>
+        <p>Headings are defined using &lt;h1&gt; to &lt;h6&gt;, and paragraphs with &lt;p&gt;. Links use the &lt;a&gt; tag.</p>
+        <p>HTML elements can be nested to create complex page structures.</p>
+        <code>&lt;!DOCTYPE html&gt;</code>
+        <code>&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</code>
+        <ul>
+          <li>&lt;h1&gt; to &lt;h6&gt;: Headings</li>
+          <li>&lt;p&gt;: Paragraphs</li>
+          <li>&lt;img&gt;: Images</li>
+          <li>&lt;div&gt;: Containers</li>
+        </ul>
+      </article>
+    </section><hr>
+   
+    <section class="main-section" id="CSS_Basics">
+      <header>CSS Basics</header>
+      <article>
+        <p>CSS allows you to apply styles to HTML elements using selectors.</p>
+        <p>You can apply CSS inline, in a &lt;style&gt; block, or from an external stylesheet using &lt;link&gt;.</p>
+        <p>Common properties include color, font-size, padding, margin, and background-color.</p>
+        <code>h1 { font-size: 32px; }</code>
+        <code>.highlight { background-color: yellow; }</code>
+        <ul>
+          <li>Element selector: p { }</li>
+          <li>Class selector: .className { }</li>
+          <li>ID selector: #idName { }</li>
+        </ul>
+      </article>
+    </section><hr>
+   
+    <section class="main-section" id="Layout">
+      <header>Layout</header>
+      <article>
+        <p>CSS provides several layout methods, including Flexbox and CSS Grid.</p>
+        <p>Flexbox is used to distribute space along a single row or column, while Grid is for two-dimensional layouts.</p>
+        <p>Margins, padding, and positioning also play a key role in layout control.</p>
+        <code>display: flex;</code>
+        <code>grid-template-columns: 1fr 1fr 1fr;</code>
+        <ul>
+          <li>Flexbox</li>
+          <li>CSS Grid</li>
+          <li>Margin and Padding</li>
+          <li>Position: static, relative, absolute</li>
+        </ul>
+      </article>
+    </section><hr>
+   
+    <section class="main-section" id="Responsive_Design">
+      <header>Responsive Design</header>
+      <article>
+        <p>Responsive design ensures your site looks good on all devices: mobile, tablet, and desktop.</p>
+        <p>This is typically done using media queries to change layouts based on screen size.</p>
+        <p>It is a key part of modern web development and user experience.</p>
+        <code>@media (max-width: 768px) { body { flex-direction: column; } }</code>
+        <code>meta name="viewport" content="width=device-width, initial-scale=1.0"</code>
+        <ul>
+          <li>Use relative units (%, em, rem)</li>
+          <li>Design mobile-first</li>
+          <li>Use media queries for layout changes</li>
+        </ul>
+      </article>
+    </section><hr>
+
+    <section class="main-section" id="Reference">
+      <header>Reference</header>
+      <article>
+          <p>Find all references and resources on:</p>
+    <ul class="references-list">
+      <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+      <li><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a></li>
+      <li><a href="https://freecodecamp.org" target="_blank" rel="noopener noreferrer">freeCodeCamp</a></li>
+    </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
